@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Open doors",
+    "text": "Unlocks a door with a key and opens weighted doors with lever handles."
+  },
+  {
+    "title": "Move objects",
+    "text": "Lifts and carries up to 5 kg."
+  },
+  {
+    "title": "Inspect and insert",
+    "text": "Inserts tools into targets at 60 cm or on the floor. The operator has no line of sight."
+  }
+]

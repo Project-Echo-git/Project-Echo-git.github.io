@@ -1,0 +1,104 @@
+@font-face {
+  font-family: 'Outfit';
+  src: url('../fonts/outfit-latin.woff2') format('woff2');
+  font-weight: 300 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Outfit';
+  src: url('../fonts/outfit-latin-ext.woff2') format('woff2');
+  font-weight: 300 800;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+1EF2-1EFF;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('../fonts/inter-latin.woff2') format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('../fonts/inter-latin-ext.woff2') format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+1EF2-1EFF;
+}
+
+:root,
+html[data-theme='dark'] {
+  --echo-black: #0b0b0c;
+  --echo-graphite: #17171a;
+  --echo-line: #333337;
+  --echo-grey: #a6a5a5;
+  --echo-mist: #ededec;
+  --echo-orange: #ffa629;
+  --echo-gutter: 1.25rem;
+
+  --ifm-color-primary: #ffa629;
+  --ifm-color-primary-dark: #ff980a;
+  --ifm-color-primary-darker: #fb9100;
+  --ifm-color-primary-darkest: #cf7700;
+  --ifm-color-primary-light: #ffb448;
+  --ifm-color-primary-lighter: #ffbb58;
+  --ifm-color-primary-lightest: #ffd087;
+
+  --ifm-background-color: var(--echo-black);
+  --ifm-font-family-base: 'Inter', system-ui, sans-serif;
+  --ifm-heading-font-family: 'Outfit', system-ui, sans-serif;
+  --ifm-heading-font-weight: 600;
+  --ifm-navbar-background-color: var(--echo-black);
+  --ifm-navbar-height: 4.25rem;
+  --ifm-navbar-shadow: none;
+  --ifm-navbar-link-hover-color: var(--echo-orange);
+}
+
+p,
+li {
+  text-wrap: pretty;
+}
+
+.navbar {
+  padding-inline: var(--echo-gutter);
+}
+
+@media (min-width: 997px) {
+  html[data-theme='dark'] {
+    --echo-gutter: 2.5rem;
+  }
+}
+
+:focus-visible {
+  outline: 3px solid var(--echo-orange);
+  outline-offset: 3px;
+}
+
+.navbar__title {
+  font-family: var(--ifm-heading-font-family);
+  font-size: 1.15rem;
+}
+
+.navbar__logo {
+  display: flex;
+  align-items: center;
+}
+
+.navbar__items--right .navbar-cta {
+  margin-left: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  background: var(--echo-orange);
+  color: var(--echo-black);
+  font-weight: 600;
+}
+
+.navbar__items--right .navbar-cta:hover {
+  background: #fff;
+  color: var(--echo-black);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}

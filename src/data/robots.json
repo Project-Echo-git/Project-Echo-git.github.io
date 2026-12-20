@@ -1,0 +1,40 @@
+[
+  {
+    "name": "ECHO I",
+    "stage": "Built",
+    "image": "echo-1.jpg",
+    "alt": "ECHO I on a wooden table: a white camera head on a neck, two arms and a red hand prototype on one arm",
+    "points": [
+      "Two modular 5‑DOF arms",
+      "A 2‑DOF neck with a depth camera",
+      "A first hand prototype"
+    ]
+  },
+  {
+    "name": "ECHO II",
+    "stage": "2026–2027",
+    "current": true,
+    "image": "echo-2.jpg",
+    "alt": "Render of ECHO II: a humanoid upper body with orange, white and black arms, mounted on a black stand",
+    "points": [
+      "The full upper body on a stand, designed to go on legs later",
+      "Our own hands, with a 2‑DOF wrist and touch sensors",
+      "Trained on recordings of us operating it by remote control"
+    ],
+    "goalLabel": "Goal",
+    "goal": "By June 2027 it opens a door with a key and moves a 5 kg object on its own, live."
+  },
+  {
+    "name": "ECHO III",
+    "stage": "Next",
+    "image": "echo-3.jpg",
+    "alt": "Concept render of a complete humanoid with legs in orange, white and black, seen from the front",
+    "note": "Concept, not the final design",
+    "points": [
+      "Adds legs to the upper body",
+      "Built for the RoboCup Rescue lanes: stairs, slopes, gravel and weighted doors"
+    ],
+    "goalLabel": "Goal",
+    "goal": "Complete every RoboCup Rescue task."
+  }
+]

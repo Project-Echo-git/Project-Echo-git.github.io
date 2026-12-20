@@ -1,0 +1,50 @@
+{
+  "groupPhoto": "TODO",
+  "departments": [
+    {
+      "name": "Management",
+      "members": [
+        {"name": "Arne-Wolf Lenssens", "role": "Founder & Robot learning engineer", "photo": "TODO"},
+        {"name": "Shawn-Douglas Hammond", "role": "Operational Manager", "photo": "TODO"},
+        {"name": "Jula Tijink", "role": "Public relations & event manager", "photo": "TODO"}
+      ]
+    },
+    {
+      "name": "Embedded",
+      "members": [
+        {"name": "Ege Deniz", "role": "Team lead", "photo": "TODO"},
+        {"name": "Matteo", "role": "Embedded engineer", "photo": "TODO"},
+        {"name": "Leen", "role": "Embedded engineer", "photo": "TODO"},
+        {"name": "Mahic Shah", "role": "Embedded engineer", "photo": "TODO"}
+      ]
+    },
+    {
+      "name": "Perception",
+      "members": [
+        {"name": "Anwita", "role": "Perception engineer", "photo": "TODO"},
+        {"name": "Saurav", "role": "Perception engineer", "photo": "TODO"},
+        {"name": "Leroy", "role": "Perception engineer", "photo": "TODO"}
+      ]
+    },
+    {
+      "name": "Mechanical upper body",
+      "members": [
+        {"name": "Fardien Azizi", "role": "Team lead", "photo": "TODO"},
+        {"name": "Bertjan Risseeuw", "role": "Manufacturing engineer", "photo": "TODO"},
+        {"name": "Augustas Pugzly", "role": "Arm mechanical engineer", "photo": "TODO"},
+        {"name": "Alvar Ehrnrooth", "role": "Arm mechanical engineer", "photo": "TODO"},
+        {"name": "Nicholas van der Pouw", "role": "Chief hand mechanical engineer", "photo": "TODO"},
+        {"name": "Lukas Hoek", "role": "Hand mechanical engineer", "photo": "TODO"},
+        {"name": "Daniel Lippens", "role": "Hand mechanical engineer", "photo": "TODO"}
+      ]
+    },
+    {
+      "name": "Exterior",
+      "members": [
+        {"name": "Anton Kuehr", "role": "Team lead", "photo": "TODO"},
+        {"name": "Sanjana Sharvani Kappagantula", "role": "Exterior designer", "photo": "TODO"},
+        {"name": "Irene van de Noort", "role": "Exterior designer", "photo": "TODO"}
+      ]
+    }
+  ]
+}

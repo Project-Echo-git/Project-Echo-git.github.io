@@ -1,0 +1,10 @@
+[
+  {"name": "AMD", "url": "https://www.amd.com", "logo": "amd.png", "contribution": "Halo mini PC for compute"},
+  {"name": "CubeMars", "url": "https://www.cubemars.com", "logo": "cubemars.png", "contribution": "Actuators"},
+  {"name": "RLS", "url": "https://www.rls.si", "logo": "rls.png", "contribution": "Encoders for teleoperation"},
+  {"name": "Onshape", "url": "https://www.onshape.com", "logo": "onshape.png", "contribution": "Professional CAD software"},
+  {"name": "Jane Street", "url": "https://www.janestreet.com", "logo": "jane-street.png", "contribution": "Financial support"},
+  {"name": "igus", "url": "https://www.igus.eu", "logo": "igus.png", "contribution": "Power supply and materials"},
+  {"name": "Percipio.XYZ", "url": "https://www.percipio.xyz", "logo": "percipio.png", "contribution": "Depth camera"},
+  {"name": "SenseGlove", "url": "https://www.senseglove.com", "logo": "senseglove.png", "contribution": "Teleoperation set for the hands"}
+]

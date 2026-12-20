@@ -1,0 +1,14 @@
+node_modules/
+build/
+.docusaurus/
+static/img/gen/
+src/generated/
+.DS_Store
+*.log
+.env*
+.claude/
+homepage-preview.png
+
+# Internal working notes, kept out of the public repository
+PLAN.md
+CLAUDE.md
