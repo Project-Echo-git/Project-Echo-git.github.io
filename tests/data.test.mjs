@@ -6,6 +6,7 @@ const read = (file) => JSON.parse(readFileSync(file, 'utf8'));
 const team = read('src/data/team.json');
 const partners = read('src/data/partners.json');
 const robots = read('src/data/robots.json');
+const mission = read('src/data/mission.json');
 const images = read('src/generated/images.json');
 
 const members = team.departments.flatMap((d) => d.members);
@@ -47,5 +48,15 @@ test('every robot has an image with alt text and at most three key points', () =
     assert.ok(robot.alt?.trim(), `${robot.name} has no alt text`);
     const points = robot.points.length;
     assert.ok(points >= 1 && points <= 3, `${robot.name} has ${points} key points`);
+  }
+});
+
+test('every mission photo exists, has alt text and a caption, and credits its photographer', () => {
+  for (const {image, alt, caption, credit, source} of mission.photos) {
+    assertPicture(`rescue/${image}`, 'Mission section');
+    assert.ok(alt?.trim(), `${image} has no alt text`);
+    assert.ok(caption?.trim(), `${image} has no caption`);
+    assert.ok(credit?.trim(), `${image} has no credit: the name of the photographer`);
+    assert.equal(new URL(source).protocol, 'https:', `${image}: source must link to the original photo`);
   }
 });
