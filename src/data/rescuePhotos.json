@@ -1,0 +1,23 @@
+[
+  {
+    "image": "arena.jpg",
+    "alt": "A competition arena inside a large white tent: a maze of wooden walls with blue barrels and a car in the middle",
+    "caption": "The arena",
+    "credit": "RoboCup / Bart van Overbeeke",
+    "source": "https://www.flickr.com/photos/robocup2013/9157812253/"
+  },
+  {
+    "image": "rubble.jpg",
+    "alt": "A tracked robot with a camera drives over a pile of loose concrete blocks",
+    "caption": "Crossing rubble",
+    "credit": "RoboCup / Albert van Breemen",
+    "source": "https://www.flickr.com/photos/robocup2013/10151780406/"
+  },
+  {
+    "image": "ramp.jpg",
+    "alt": "A robot on four tracks climbs a steep ramp covered with a black rubber mat",
+    "caption": "Climbing a steep ramp",
+    "credit": "RoboCup / Albert van Breemen",
+    "source": "https://www.flickr.com/photos/robocup2013/10151694325/"
+  }
+]

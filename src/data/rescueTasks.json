@@ -1,14 +1,10 @@
 [
   {
-    "title": "Open doors",
-    "text": "Unlocks a door with a key and opens weighted doors with lever handles."
+    "title": "Our first year",
+    "text": "We build the upper body, ECHO II. It has to open a door with a key and move a 5 kg object on its own. We chose these two tasks because they test manipulation and do not need legs."
   },
   {
-    "title": "Move objects",
-    "text": "Lifts and carries up to 5 kg."
-  },
-  {
-    "title": "Inspect and insert",
-    "text": "Inserts tools into targets at 60 cm or on the floor. The operator has no line of sight."
+    "title": "After that",
+    "text": "We add legs and take on the rest of RoboCup Rescue, such as stairs, slopes, gravel and weighted doors."
   }
 ]

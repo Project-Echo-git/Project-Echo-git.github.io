@@ -4,9 +4,9 @@ import Layout from '@theme/Layout';
 import React, {type ReactNode} from 'react';
 import Award from '../components/Award';
 import Hero from '../components/Hero';
-import Mission from '../components/Mission';
 import Partners from '../components/Partners';
 import PartnerWithUs from '../components/PartnerWithUs';
+import RoboCupRescue from '../components/RoboCupRescue';
 import Robots from '../components/Robots';
 import Team from '../components/Team';
 import Why from '../components/Why';
@@ -22,7 +22,7 @@ export default function Home(): ReactNode {
         <Hero />
         <Partners />
         <Why />
-        <Mission />
+        <RoboCupRescue />
         <Robots />
         <Award />
         <PartnerWithUs />

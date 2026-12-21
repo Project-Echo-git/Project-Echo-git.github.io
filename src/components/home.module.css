@@ -319,36 +319,22 @@
   padding-block: 2rem 3.5rem;
 }
 
-.testing {
+.statements {
   display: grid;
   gap: 2rem;
-  padding-block: 2.5rem 1rem;
+  margin: 0;
+  padding-block: 2.5rem 4rem;
   border-top: 1px solid var(--echo-line);
 }
 
-.testing h3 {
-  margin: 0;
-  font-size: 1.5rem;
-}
-
-.testing p {
-  margin: 0.75rem 0 0;
-  line-height: 1.6;
-}
-
-.testing dl {
-  display: grid;
-  gap: 1.5rem;
-  margin: 0;
-}
-
-.testing dt {
+.statements dt {
   color: var(--echo-orange);
-  font: 600 1.25rem/1.3 var(--ifm-heading-font-family);
+  font: 600 1.5rem/1.3 var(--ifm-heading-font-family);
 }
 
-.testing dd {
-  margin: 0.4rem 0 0;
+.statements dd {
+  margin: 0.5rem 0 0;
+  font-size: 1.0625rem;
   line-height: 1.6;
 }
 
@@ -377,19 +363,14 @@
     padding-block: 4rem;
   }
 
-  .testing {
-    grid-template-columns: 1fr 3fr;
-    gap: 4rem;
-    padding-block: 3rem 1rem;
-  }
-
-  .testing dl {
+  .statements {
     grid-template-columns: repeat(3, 1fr);
-    gap: 2.5rem;
+    gap: 3.5rem;
+    padding-block: 3rem 5.5rem;
   }
 }
 
-/* Mission */
+/* RoboCup Rescue */
 .rescue {
   padding-block: clamp(4.5rem, 10vw, 8.5rem);
   background: var(--echo-mist);
@@ -416,20 +397,28 @@
   line-height: 1.6;
 }
 
+.rescueText h3 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.rescueText h3 + p {
+  margin-top: 0.75rem;
+}
+
 .rescueText dl {
   display: grid;
-  align-content: start;
-  gap: 1.5rem;
-  margin: 0;
+  gap: 1.25rem;
+  margin: 2rem 0 0;
 }
 
 .rescueText dl > div {
-  padding-top: 1.25rem;
+  padding-top: 1rem;
   border-top: 3px solid var(--echo-black);
 }
 
 .rescueText dt {
-  font: 600 1.5rem/1.2 var(--ifm-heading-font-family);
+  font: 600 1.25rem/1.2 var(--ifm-heading-font-family);
 }
 
 .rescueText dd {

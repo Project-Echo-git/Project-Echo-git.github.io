@@ -46,7 +46,8 @@ Every line except the last one in a department ends with a comma. No photo yet? 
 | Robots | `src/data/robots.json`, pictures in `media/robots/` |
 | Email, social media and wiki links | `src/data/site.json` |
 | RoboCup Rescue tasks | `src/data/rescueTasks.json` |
-| Mission, vision, goal and the RoboCup Rescue photos | `src/data/mission.json`, pictures in `media/rescue/` |
+| RoboCup Rescue photos | `src/data/rescuePhotos.json`, pictures in `media/rescue/` |
+| Mission, vision and goal | `src/data/mission.json` |
 | What a partner gets, and the 2027 dates | `src/data/partnerOffer.ts` |
 | Other text | The section's file in `src/components/` |
 

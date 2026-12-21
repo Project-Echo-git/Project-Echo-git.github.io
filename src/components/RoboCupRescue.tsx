@@ -1,12 +1,13 @@
 import Link from '@docusaurus/Link';
 import React, {type ReactNode} from 'react';
-import mission from '../data/mission.json';
+import photos from '../data/rescuePhotos.json';
+import tasks from '../data/rescueTasks.json';
 import Picture from './Picture';
 import styles from './home.module.css';
 
-export default function Mission(): ReactNode {
+export default function RoboCupRescue(): ReactNode {
   return (
-    <section className={styles.rescue} id="mission">
+    <section className={styles.rescue} id="robocup-rescue">
       <div className={styles.inner}>
         <div className={styles.rescueText}>
           <div>
@@ -22,17 +23,24 @@ export default function Mission(): ReactNode {
               what the robot’s own sensors show.
             </p>
           </div>
-          <dl>
-            {mission.statements.map(({title, text}) => (
-              <div key={title}>
-                <dt>{title}</dt>
-                <dd>{text}</dd>
-              </div>
-            ))}
-          </dl>
+          <div>
+            <h3>Manipulation first, then walking</h3>
+            <p>
+              Building a humanoid that can walk and use its hands is extremely challenging. We make it manageable by
+              getting manipulation right before we add the complexity of walking on two legs.
+            </p>
+            <dl>
+              {tasks.map(({title, text}) => (
+                <div key={title}>
+                  <dt>{title}</dt>
+                  <dd>{text}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
         </div>
         <ul className={styles.rescuePhotos}>
-          {mission.photos.map(({image, alt, caption, credit, source}) => (
+          {photos.map(({image, alt, caption, credit, source}) => (
             <li key={image}>
               <figure>
                 <Picture

@@ -1,5 +1,5 @@
 import React, {type ReactNode} from 'react';
-import tasks from '../data/rescueTasks.json';
+import mission from '../data/mission.json';
 import Picture from './Picture';
 import styles from './home.module.css';
 
@@ -20,27 +20,21 @@ export default function Why(): ReactNode {
               to build one complete humanoid.
             </p>
             <p>
-              An open-source robot that nobody uses is not really open source. So we compete first, to prove our humanoid
-              works and is worth building on.
+              An open-source robot that nobody uses is not really open source. So we first compete in RoboCup
+              Rescue, to prove our humanoid works and is worth building on.
             </p>
           </div>
         </div>
       </div>
       <div className={styles.inner}>
-        <div className={styles.testing}>
-          <div>
-            <h3>RoboCup Rescue is our testing ground</h3>
-            <p>There we measure where the human form helps and where it falls short.</p>
-          </div>
-          <dl>
-            {tasks.map(({title, text}) => (
-              <div key={title}>
-                <dt>{title}</dt>
-                <dd>{text}</dd>
-              </div>
-            ))}
-          </dl>
-        </div>
+        <dl className={styles.statements}>
+          {mission.map(({title, text}) => (
+            <div key={title}>
+              <dt>{title}</dt>
+              <dd>{text}</dd>
+            </div>
+          ))}
+        </dl>
       </div>
     </section>
   );

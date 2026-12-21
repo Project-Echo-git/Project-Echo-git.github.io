@@ -6,7 +6,7 @@ const read = (file) => JSON.parse(readFileSync(file, 'utf8'));
 const team = read('src/data/team.json');
 const partners = read('src/data/partners.json');
 const robots = read('src/data/robots.json');
-const mission = read('src/data/mission.json');
+const rescuePhotos = read('src/data/rescuePhotos.json');
 const images = read('src/generated/images.json');
 
 const members = team.departments.flatMap((d) => d.members);
@@ -51,9 +51,9 @@ test('every robot has an image with alt text and at most three key points', () =
   }
 });
 
-test('every mission photo exists, has alt text and a caption, and credits its photographer', () => {
-  for (const {image, alt, caption, credit, source} of mission.photos) {
-    assertPicture(`rescue/${image}`, 'Mission section');
+test('every RoboCup Rescue photo exists, has alt text and a caption, and credits its photographer', () => {
+  for (const {image, alt, caption, credit, source} of rescuePhotos) {
+    assertPicture(`rescue/${image}`, 'RoboCup Rescue section');
     assert.ok(alt?.trim(), `${image} has no alt text`);
     assert.ok(caption?.trim(), `${image} has no caption`);
     assert.ok(credit?.trim(), `${image} has no credit: the name of the photographer`);
